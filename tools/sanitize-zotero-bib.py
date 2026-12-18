@@ -1,4 +1,10 @@
 #!/usr/bin/env python
+# /// script
+# requires-python = "==3.13.*"
+# dependencies = ["bibtexparser>=1,<2"]
+# ///
+
+"""Convert one Zotero BibLaTeX export into a cleaned bibliography file."""
 
 import argparse
 import bibtexparser

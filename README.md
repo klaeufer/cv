@@ -6,6 +6,28 @@ This is my CV in LaTeX based on the [moderncv](https://ctan.org/pkg/moderncv) cl
 
 You can view/download the latest version [here](https://github.com/klaeufer/cv/releases/latest/download/klaeufer.pdf).
 
+## Building locally
+
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/), `curl`,
+and a TeX distribution with `latexmk` and Biber. If refreshing GitHub
+contribution data on macOS, also install GNU Coreutils for `gdate`.
+Run these commands from the repository root:
+
+```sh
+./build-full.sh   # Generate sources, fetch data, and compile the CV
+./build-quick.sh  # Recompile using the generated sources already on disk
+```
+
+To generate sources without compiling, run `./pre-build.sh`. It invokes the
+Python helpers with `uv run`, and you can run them individually the same way
+(for example, `uv run tools/instantiate-cv-template.py`). Each helper declares
+its own dependencies and uses Python 3.13. uv obtains Python if needed and
+uses cached environments; there is no `.venv` to create or activate.
+
+A local Google Scholar refresh uses the authenticated `gh` CLI to update
+GitHub repository variables. If the generated metrics file already exists,
+the pre-build step reuses it instead of refreshing it.
+
 ## Document structure
 
 All personal CV content is in LaTeX sources in the [data](../../tree/main/data) subdirectory, from which the main LaTeX source gets generated automatically:

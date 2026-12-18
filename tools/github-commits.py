@@ -1,4 +1,11 @@
 #!/usr/bin/env python
+# /// script
+# requires-python = "==3.13.*"
+# dependencies = ["beautifulsoup4", "requests"]
+# ///
+
+"""Summarize GitHub contributions for a user over a range of years."""
+
 #import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
 import requests

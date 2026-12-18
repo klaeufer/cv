@@ -1,8 +1,15 @@
 #!/usr/bin/env python3
+# /// script
+# requires-python = "==3.13.*"
+# dependencies = ["scholarly", "bibtexparser>=1,<2"]
+# ///
+
+"""Write Scholar metrics as LaTeX using CI variables or a local refresh."""
 
 import os
 import subprocess
 import argparse
+# scholarly imports the v1 BibTeXParser API without constraining its version.
 from scholarly import scholarly
 
 

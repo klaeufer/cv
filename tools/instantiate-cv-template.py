@@ -1,4 +1,10 @@
 #!/usr/bin/env python
+# /// script
+# requires-python = "==3.13.*"
+# dependencies = ["jinja2"]
+# ///
+
+"""Render the LaTeX CV from the template and numbered sections in data/."""
 
 import os
 import re

@@ -1,4 +1,10 @@
 #!/usr/bin/env python
+# /// script
+# requires-python = "==3.13.*"
+# dependencies = ["bibtexparser>=1,<2"]
+# ///
+
+"""Split a bibliography into one file per entry in a new directory."""
 
 import sys
 bib = sys.argv[1]
