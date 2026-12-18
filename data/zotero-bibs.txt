@@ -1,8 +1,9 @@
+https://www.zotero.org/groups/6803625/laufer-book
 https://www.zotero.org/groups/5882358/laufer-incollection
 https://www.zotero.org/groups/5882359/laufer-inproceedings
 https://www.zotero.org/groups/5882360/laufer-journal
 https://www.zotero.org/groups/5882361/laufer-magazine
 https://www.zotero.org/groups/5882362/laufer-misc
-https://www.zotero.org/groups/5882363/laufer-patents
+https://www.zotero.org/groups/5882363/laufer-patent
 https://www.zotero.org/groups/5882364/laufer-techreport
-https://www.zotero.org/groups/5882344/laufer-theses
+https://www.zotero.org/groups/5882344/laufer-thesis
