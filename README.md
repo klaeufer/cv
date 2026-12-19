@@ -10,7 +10,7 @@ You can view/download the latest version [here](https://github.com/klaeufer/cv/r
 
 To rebuild the CV after updating the publications in the Zotero web library,
 - manually rerun the [Deploy CV](https://github.com/klaeufer/cv/actions/workflows/main.yml) workflow,
-- then create a new tagged release.
+- then create a [new tagged release](https://github.com/klaeufer/cv/releases/new).
 
 ## Building locally
 
