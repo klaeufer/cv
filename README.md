@@ -6,6 +6,12 @@ This is my CV in LaTeX based on the [moderncv](https://ctan.org/pkg/moderncv) cl
 
 You can view/download the latest version [here](https://github.com/klaeufer/cv/releases/latest/download/klaeufer.pdf).
 
+## Updating the CV
+
+To rebuild the CV after updating the publications in the Zotero web library,
+- manually rerun the [Deploy CV](https://github.com/klaeufer/cv/actions/workflows/main.yml) workflow,
+- then create a new tagged release.
+
 ## Building locally
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/), `curl`,
